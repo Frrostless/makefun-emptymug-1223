@@ -4,9 +4,9 @@
 This small program carries a single text message from an empty
 desk mug to its owner at 3 PM, begging for an afternoon refill.
 The whole entry is the one line stored in the LINE constant
-below: the mug files a 3 PM status report (empty since lunch,
-ring stain drying, stapler judging) and trades one refill for
-its silence toward the desk plant.
+below: the mug files its own performance review (12 oz held
+at 9, every sip delivered, five hours empty) and asks for a
+refill instead of a trophy.
 
 When executed, the program validates that the line really is a
 single line of at most 160 characters, writes it to entry.txt
@@ -14,7 +14,7 @@ inside the output directory named by the MAKEFUN_OUTPUT_DIR
 environment variable (falling back to /output), and prints it
 to stdout so a human running it locally can see the result
 immediately.
-Version 3 keeps the desk-plant status text.
+Version 4 keeps the performance-review text.
 """
 
 import os
@@ -22,7 +22,7 @@ import sys
 from pathlib import Path
 
 
-LINE = "3 PM status: empty since lunch, ring stain drying, stapler judging me. One refill and I stop telling the desk plant everything. —Your mug"
+LINE = "Performance review, 3 PM: I held 12 oz at 9, delivered every sip, and sat empty for 5 hours. My one request: a refill, not a trophy."
 
 
 def validate(text: str) -> str:
